@@ -1,0 +1,7 @@
+﻿services:
+  api-rest:
+    image: api-rest
+    build:
+      context: .
+      dockerfile: Dockerfile
+
